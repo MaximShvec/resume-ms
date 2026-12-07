@@ -54,7 +54,7 @@ export function ContactForm() {
   });
 
   return (
-    <form className="mt-6 grid gap-5" onSubmit={onSubmit} noValidate>
+    <form className="mt-3 grid gap-5" onSubmit={onSubmit} noValidate>
       <Field id="name" label="Имя" error={form.formState.errors.name?.message}>
         <Input
           id="name"

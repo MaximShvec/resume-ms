@@ -25,28 +25,36 @@ export type SkillGroup = {
   items: string;
 };
 
+export type CareerStep = {
+  year: string;
+  level: string;
+  role: string;
+  companies: string;
+};
+
+export type Employment = {
+  company: string;
+  link?: { href: string; host: string };
+  details: string[];
+};
+
+/** Строки `tasks` и `achievements` поддерживают выделение `**жирным**`. */
 export type ExperienceRole = {
   title: string;
-  place: string;
-  summary: string;
-  highlights: string[];
-  projects: Project[];
+  employments: Employment[];
+  tasks: string[];
+  achievements: string[];
 };
 
 export type Project = {
+  name: string;
+  description: string;
   href: string;
   host: string;
-  description: string;
 };
 
-export type Reason = {
+export type Fact = {
   title: string;
-  text: string;
-};
-
-export type Award = {
-  title: string;
-  meta: string;
   text: string;
 };
 

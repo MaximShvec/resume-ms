@@ -14,7 +14,7 @@ export const inquirySchema = z
     message: z
       .string()
       .trim()
-      .min(10, "Опишите задачу чуть подробнее")
+      .min(10, "Сообщение слишком короткое")
       .max(1000, "Сообщение слишком длинное"),
   })
   .superRefine((value, ctx) => {
